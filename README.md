@@ -1,16 +1,29 @@
-# React + Vite
+# TaskFlow - React To-Do App
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A to-do app built with React and Vite.
 
-Currently, two official plugins are available:
+**Live demo:** https://react-todo-app-alpha-sepia.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Features
+- Add, edit, complete and delete tasks
+- Undo after deleting a task
+- Categories: Study, Work, Personal
+- Due dates, overdue and important labels
+- Search and filters
+- Progress circle
+- Tasks are saved in the browser (localStorage)
 
-## React Compiler
+## React concepts used
+- Components and props
+- `useState` and `useEffect`
+- Rendering lists with `map` and `key`
+- Controlled forms and event handling
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Run locally
+```bash
+npm install
+npm run dev
+```
 
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Author
+Nadir Ali
